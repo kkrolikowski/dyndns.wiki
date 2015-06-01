@@ -14,9 +14,10 @@ Client accounts are based on unix system accounts.
 ## Instalation
 dDNS server code is linked to MySQL libs. To build server you need to install MySQL devel libs.<br>
 
-| OS     | Command                                   |
-|--------|:------------------------------------------|
-| Ubuntu | apt-get install libmysqlclient-dev        |
+| OS      | Command                                   |
+|---------|:------------------------------------------|
+| Ubuntu  | apt-get install libmysqlclient-dev        |
+| FreeBSD | pkg install mysql56-client                |
 
 ### Compilation
 ### Installation and configuration
