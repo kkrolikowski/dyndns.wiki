@@ -1,5 +1,6 @@
+# Dynamic DNS client / server
 This is dynamic DNS server and client software.<br>
-### Server Requirements:
+## Server Requirements:
 * Operating system: Linux or FreeBSD
 * DNS software: Bind
 * MySQL database
