@@ -11,7 +11,7 @@ This is dynamic DNS server and client software.<br>
 Only authenticated clients are authorized to update particular zonefile. There's only one subdomain per client. DNS zone with serial number entry should end with comment string:
 `; serial`<br>
 **White space after semicolon is important!**<br>
-Client accounts are based on unix system accounts.
+Client accounts are based on MySQL database contents.
 ## Installation
 dDNS server code is linked to MySQL libs. To build server you need to install MySQL devel libs.
 Source code can be obtained from [Download page](https://github.com/kkrolikowski/dyndns/wiki/Download).<br>
