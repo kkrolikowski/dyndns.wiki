@@ -11,9 +11,12 @@ Only authenticated clients are authorized to update particular zonefile. There's
 `; serial`<br>
 **White space after semicolon is important!**<br>
 Client accounts are based on unix system accounts.
-## Installation
-dDNS server code is linked to MySQL libs. To build server you need to install MySQL devel libs.
-Ubuntu:
-`~# apt-get install libmysqlclient-dev`
+## Instalation
+dDNS server code is linked to MySQL libs. To build server you need to install MySQL devel libs.<br>
+
+| OS     | Command                                   |
+|--------|:------------------------------------------|
+| Ubuntu | apt-get install libmysqlclient-dev        |
+
 ### Compilation
 ### Installation and configuration
