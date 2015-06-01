@@ -1,2 +1,3 @@
-+ [Server Requirements](#server-requirements)
-+ [Synopsis](#synopsis)
++ **[Server Requirements](#server-requirements)**
++ **[Synopsis](#synopsis)**
++ **[Installation](#installation)**
