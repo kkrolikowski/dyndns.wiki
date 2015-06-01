@@ -11,3 +11,6 @@ Only authenticated clients are authorized to update particular zonefile. There's
 `; serial`<br>
 **White space after semicolon is important!**<br>
 Client accounts are based on unix system accounts.
+## Installation
+### Compilation
+### Installation and configuration
