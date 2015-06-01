@@ -34,6 +34,7 @@ mysql> GRANT ALL ON dyndns.* to 'dyndns_user'@'%' IDENTIFIED by 'someRandomPassw
 mysql> FLUSH PRIVILEGES;
 ```
 <br>
-Once you allready have new database and database user associated with it you are in position to import database schema.
+Once you allready have new database and database user associated with it you are in position to import database schema. Go to dDNS-ng/doc directory and run a command:<br>
+``# mysql -uroot -p dyndns < dbschema.sql``<br>
 #### Configuration file
 #### Running a server
