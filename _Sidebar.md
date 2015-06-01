@@ -1,1 +1,2 @@
-[Server Requirements](#server-requirements)
++ [Server Requirements](#server-requirements)
++ [Synopsis](#synopsis)
