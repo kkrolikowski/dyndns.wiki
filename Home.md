@@ -15,7 +15,7 @@ Only authenticated clients are authorized to update particular zonefile. There's
 Client accounts are based on MySQL database contents.
 ## Installation
 dDNS server code is linked to MySQL libs. To build server you need to install MySQL devel libs.
-Source code can be obtained from [Download page](https://github.com/kkrolikowski/dyndns/wiki/Download).<br>
+Source code can be obtained from [Download page](https://github.com/kkrolikowski/dyndns/wiki/Download). You can clone it direcly from Github as well.<br>
 
 | OS      | Command                                   |
 |---------|:------------------------------------------|
