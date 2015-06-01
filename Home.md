@@ -12,7 +12,7 @@ Only authenticated clients are authorized to update particular zonefile. There's
 `; serial`<br>
 **White space after semicolon is important!**<br>
 Client accounts are based on unix system accounts.
-## Instalation
+## Installation
 dDNS server code is linked to MySQL libs. To build server you need to install MySQL devel libs.<br>
 
 | OS      | Command                                   |
@@ -22,3 +22,6 @@ dDNS server code is linked to MySQL libs. To build server you need to install My
 
 ### Compilation
 ### Installation and configuration
+#### Database preparation
+#### Configuration file
+#### Running a server
