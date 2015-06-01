@@ -22,14 +22,14 @@ Source code can be obtained from [Download page](https://github.com/kkrolikowski
 | FreeBSD | pkg install mysql56-client                |
 
 ### Compilation
-After uncompressing an archive go to dDNS-ng/src directory and type make. If you are a FreeBSD user type: gmake.
+After uncompressing an archive go to dDNS-ng/src directory and type **make**. If you are a FreeBSD user type: **gmake**.
 
 ### Installation and configuration
 Running server requires few additional steps. First of all we have to prepare a database and than we will be ready to edit configuration file.
 #### Database preparation
 Running dDNS-ng for the first time we have to create new database and database user account with decent privileges to tablespace. This can be done with these steps<br>
-```
-mysql> create database dyndns;
+```sql
+mysql> CREATE DATABASE dyndns;
 mysql> GRANT ALL ON dyndns.* to 'dyndns_user'@'%' IDENTIFIED by 'someRandomPassword';
 mysql> FLUSH PRIVILEGES;
 ```
