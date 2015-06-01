@@ -3,4 +3,4 @@
 + **[Installation](https://github.com/kkrolikowski/dyndns/wiki#installation)**
  + **[Compilation](https://github.com/kkrolikowski/dyndns/wiki#compilation)**
  + **[Installation and configuration](https://github.com/kkrolikowski/dyndns/wiki#installation-and-configuration)**
-  + **[Database preparation](https://github.com/kkrolikowski/dyndns/wiki#database-preparation)**
+   + **[Database preparation](https://github.com/kkrolikowski/dyndns/wiki#database-preparation)**
