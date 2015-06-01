@@ -34,5 +34,6 @@ mysql> GRANT ALL ON dyndns.* to 'dyndns_user'@'%' IDENTIFIED by 'someRandomPassw
 mysql> FLUSH PRIVILEGES;
 ```
 <br>
+Once you allready have new database and database user associated with it you are in position to import database schema.
 #### Configuration file
 #### Running a server
