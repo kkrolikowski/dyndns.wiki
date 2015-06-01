@@ -1,4 +1,5 @@
-+ **[Server Requirements](#server-requirements)**
-+ **[Synopsis](#synopsis)**
-+ **[Installation](#installation)**
- + **[Compilation](#compilation)**
++ **[Server Requirements](https://github.com/kkrolikowski/dyndns/wiki#server-requirements)**
++ **[Synopsis](https://github.com/kkrolikowski/dyndns/wiki#synopsis)**
++ **[Installation](https://github.com/kkrolikowski/dyndns/wiki#installation)**
+ + **[Compilation](https://github.com/kkrolikowski/dyndns/wiki#compilation)**
+ + **[Installation and configuration](https://github.com/kkrolikowski/dyndns/wiki#installation-and-configuration)**
