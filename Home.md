@@ -1,1 +1,13 @@
-test
+This is dynamic DNS server and client software.<br>
+### Server Requirements:
+* Operating system: Linux or FreeBSD
+* DNS software: Bind
+* MySQL database
+* SMTP server (i.e. postfix)
+* Platforms: x86, x86_64
+
+## Synopsis
+Only authenticated clients are authorized to update particular zonefile. There's only one subdomain per client. DNS zone with serial number entry should end with comment string:
+`; serial`<br>
+**White space after semicolon is important!**<br>
+Client accounts are based on unix system accounts.
