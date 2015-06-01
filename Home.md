@@ -1,7 +1,7 @@
 # Dynamic DNS client / server
-This is dynamic DNS server and client software. In this version i've made decision to put user accounts into MySQL database instead of unix system accounts. This approach opened a new opportunities. With database we can incorporate som web based user accounts management. Provide IP change history option for users and much more.
+This is dynamic DNS server and client software. In this version i've made decision to put user accounts into MySQL database instead of unix system accounts. This approach opened a new opportunities. With database we can incorporate some web based user accounts management. Provide IP change history option for users and much more.
 
-## Server Requirements:
+## Server Requirements
 * Operating system: Linux or FreeBSD
 * DNS software: Bind
 * MySQL database
