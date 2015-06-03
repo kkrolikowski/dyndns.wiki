@@ -59,3 +59,11 @@ Server (and client) cofiguration file comes with few defaults which you can chan
 | smtp_port | 25 | SMTP server port. Leave it unchanged if it runs on standard 25/tcp port
 | mail_from | dyndns@example.com | email address which will be set as sender address (From). It can be alias to your existing account
 #### Running a server
+Tu run installed and configured dDNS server switch to root account and run:
+```bash
+# ddns-server -c /etc/dyndns-server.conf
+```
+Program will run in background. If you want to keep dDNS server running after system reboot add it to /etc/rc.local file with full path to the executable.
+```bash
+/usr/bin/ddns-server -c /etc/dyndns-server.conf
+```
