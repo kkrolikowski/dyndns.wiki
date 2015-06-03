@@ -26,7 +26,7 @@ Source code can be obtained from [Download page](https://github.com/kkrolikowski
 After uncompressing an archive go to dDNS-ng/src directory and type **make**. If you are a FreeBSD user type: **gmake**.
 
 ### Installation and configuration
-Running server requires few additional steps. First of all we have to prepare a database and than we will be ready to edit configuration file.
+Running server requires few additional steps. First of all we have to prepare a database and than we will be ready to run install.sh script and edit configuration file.
 #### Database preparation
 Running dDNS-ng for the first time we have to create new database and database user account with decent privileges to tablespace. This can be done with these steps<br>
 ```sql
@@ -35,7 +35,7 @@ mysql> GRANT ALL ON dyndns.* to 'dyndns_user'@'%' IDENTIFIED by 'someRandomPassw
 mysql> FLUSH PRIVILEGES;
 ```
 <br>
-Once you allready have new database and database user associated with it you are in position to import database schema. Go to dDNS-ng/doc directory and run a command:<br>
-``# mysql -uroot -p dyndns < dbschema.sql``<br>
+Once you allready have new database and database user associated with it you are in position to run **install.sh** script. Go to dDNS-ng/src directory and run a command:<br>
+``# ./install.sh server<br>
 #### Configuration file
 #### Running a server
