@@ -40,5 +40,7 @@ Once you allready have new database and database user associated with it you are
 # ./install.sh server
 ```
 <br>
+This is an interactive script, so follow the instructions appearing on the screen. In result you will have server (or client) program and associated configuration file copied in proper place.
+
 #### Configuration file
 #### Running a server
