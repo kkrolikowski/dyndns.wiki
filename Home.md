@@ -43,4 +43,10 @@ Once you allready have new database and database user associated with it you are
 This is an interactive script, so follow the instructions appearing on the screen. In result you will have server (or client) program and associated configuration file copied in proper place. Installation script will also ask you to provide data for initial admin account. These information will be stored in newly created database.
 
 #### Configuration file
+Server (and client) cofiguration file comes with few defaults which you can change if you want. All of the options are summarized below<br>
+
+| Option  | Default | Description                    |
+|---------|:-------:|:-------------------------------|
+| zones   | none    | absolute path to zonedir.
+
 #### Running a server
