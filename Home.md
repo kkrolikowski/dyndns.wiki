@@ -52,4 +52,10 @@ Server (and client) cofiguration file comes with few defaults which you can chan
 | log       | none    | absolute path to logfile
 | pid       | /var/run/ddns-server.pid | pidfile location
 | db_host   | localhost | your MySQL server address. Leave it unchanged if you run it on the same machine like ddns-server
+| db_name   | database | Database name
+| db_user   | user     | Database user account
+| db_secret | password | Database user's password.
+| smtp_ip   | 127.0.0.1 | SMTP server IP Address. Leave it unchanged if you run it on the same machine like ddns-server
+| smtp_port | 25 | SMTP server port. Leave it unchanged if it runs on standard 25/tcp port
+| mail_from | dyndns@example.com | email address which will be set as sender address (From). It can be alias to your existing account
 #### Running a server
