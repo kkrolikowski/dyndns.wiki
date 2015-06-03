@@ -51,4 +51,5 @@ Server (and client) cofiguration file comes with few defaults which you can chan
 | listen_on | 12345   | TCP port on which server will wait for connections. Please make exception in firewall rules if necessary.
 | log       | none    | absolute path to logfile
 | pid       | /var/run/ddns-server.pid | pidfile location
+| db_host   | localhost | your MySQL server address. Leave it unchanged if you run it on the same machine like ddns-server
 #### Running a server
