@@ -63,7 +63,7 @@ Tu run installed and configured dDNS server switch to root account and run:
 ```bash
 # ddns-server -c /etc/dyndns-server.conf
 ```
-Program will run in background. If you want to keep dDNS server running after system reboot add it to /etc/rc.local file with full path to the executable.
+Program will run in background. If you want to keep dDNS server running after system reboot add it to **/etc/rc.local** file with full path to the executable.
 ```bash
 /usr/bin/ddns-server -c /etc/dyndns-server.conf
 ```
