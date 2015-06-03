@@ -45,8 +45,9 @@ This is an interactive script, so follow the instructions appearing on the scree
 #### Configuration file
 Server (and client) cofiguration file comes with few defaults which you can change if you want. All of the options are summarized below<br>
 
-| Option  | Default | Description                    |
-|---------|:-------:|:-------------------------------|
-| zones   | none    | absolute path to zonedir.
+| Option    | Default | Description                                         |
+|-----------|:-------:|:----------------------------------------------------|
+| zones     | none    | absolute path to bind directory where zonefiles are stored. **IMPORTANT NOTE!**: path have to end with trailing / |
+| listen_on | 12345   | TCP port on which server will wait for connections. Please make exception in firewall rules if necessary.
 
 #### Running a server
