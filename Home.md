@@ -36,6 +36,9 @@ mysql> FLUSH PRIVILEGES;
 ```
 <br>
 Once you allready have new database and database user associated with it you are in position to run **install.sh** script. Go to dDNS-ng/src directory and run a command:<br>
-``# ./install.sh server``<br>
+```bash
+# ./install.sh server
+```
+<br>
 #### Configuration file
 #### Running a server
