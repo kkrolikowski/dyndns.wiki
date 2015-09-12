@@ -43,7 +43,7 @@ Once you allready have new database and database user associated with it you are
 ```bash
 # ./install.sh server
 ```
-This is an interactive script, so follow the instructions appearing on the screen. In result you will have server (or client) binary and associated configuration file copied in proper place. Installation script will also ask you to provide several data to configure your website. At the end install.sh will show VirtualHost configuration ready to paste into apache files.
+This is an interactive script, so follow the instructions appearing on the screen. In result you will have server (or client) binary and associated configuration file copied in proper place. Installation script will also ask you to provide several data to configure your website. At the end **install.sh** script will display VirtualHost configuration ready to paste into apache files.
 
 
 #### Configuration file
