@@ -8,6 +8,10 @@ This is dynamic DNS server and client software. In this version i've made decisi
 * SMTP server (i.e. postfix)
 * Platforms: x86, x86_64
 
+## Web environment
+ * apache webserver
+ * PHP with mysql support
+
 ## Synopsis
 Only authenticated clients are authorized to update particular zonefile. DNS zone with serial number entry should end with comment string:
 ```
@@ -37,8 +41,8 @@ Once you allready have new database and database user associated with it you are
 ```bash
 # ./install.sh server
 ```
-<br>
-This is an interactive script, so follow the instructions appearing on the screen. In result you will have server (or client) program and associated configuration file copied in proper place. Installation script will also ask you to provide data for initial admin account. These information will be stored in newly created database.
+This is an interactive script, so follow the instructions appearing on the screen. In result you will have server (or client) binary and associated configuration file copied in proper place. Installation script will also ask you to provide several data to configure your website. At the end install.sh will show VirtualHost configuration ready to paste into apache files.
+
 
 #### Configuration file
 Server (and client) cofiguration file comes with few defaults which you can change if you want. All of the options are summarized below<br>
