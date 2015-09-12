@@ -10,7 +10,8 @@ This is dynamic DNS server and client software. In this version i've made decisi
 
 ## Synopsis
 Only authenticated clients are authorized to update particular zonefile. DNS zone with serial number entry should end with comment string:
-```; serial
+```
+; serial
 ```
 **White space after semicolon is important!**<br>
 Client accounts are based on MySQL database contents. Every registered user can add as many domains as he want.
