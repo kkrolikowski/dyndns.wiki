@@ -52,6 +52,7 @@ Server (and client) cofiguration file comes with few defaults which you can chan
 | Option    | Default | Description                                         |
 |-----------|:-------:|:----------------------------------------------------|
 | zones     | none    | absolute path to bind directory where zonefiles are stored. **IMPORTANT NOTE!**: path have to end with trailing / |
+| named_conf | none | absolute path to named.conf or other file which can store zones definitions |
 | listen_on | 12345   | TCP port on which server will wait for connections. Please make exception in firewall rules if necessary.
 | log       | none    | absolute path to logfile
 | pid       | /var/run/ddns-server.pid | pidfile location
