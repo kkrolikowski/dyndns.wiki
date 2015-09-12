@@ -23,6 +23,7 @@ Source code can be obtained from [Download page](https://github.com/kkrolikowski
 |---------|:------------------------------------------|
 | Ubuntu  | apt-get install libmysqlclient-dev        |
 | FreeBSD | pkg install mysql56-client                |
+| Centos  | yum -y install mariadb-devel mariadb-libs |
 
 ### Compilation
 After uncompressing an archive go to dDNS-ng/src directory and type **make**. If you are a FreeBSD user type: **gmake**.
