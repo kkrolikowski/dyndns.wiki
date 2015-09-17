@@ -1,2 +1,0 @@
-New source code can be always obtained from master branch. You can clone it or download a zipfile (or tarball) as well.
-* dDNS [[zip](https://github.com/kkrolikowski/dyndns/archive/master.zip)][[tar.gz](https://github.com/kkrolikowski/dyndns/archive/master.tar.gz)]
