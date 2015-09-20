@@ -1,1 +1,1 @@
-Free as a Freedom
+dDNS-ng
