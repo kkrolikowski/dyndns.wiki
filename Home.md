@@ -1,1 +1,2 @@
-Welcome to the dyndns wiki!
+# Release notes
+
