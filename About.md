@@ -4,4 +4,4 @@
 Multidomain part offers every registered user use his own domain for dynamic IP updates.
 
 ## History
-I've started coding this project since about February 2015. First incarnation of server was very simple. It was single process that was able to authenticate and authorize users against existing unix system accounts. The only way to gain access to the system was e-mail to the administrator.
+I've started coding this project since about February 2015. First incarnation of the server was very simple. It was single process that was able to authenticate and authorize users against existing unix system accounts. The only way to gain access to the system was e-mail to the administrator.
